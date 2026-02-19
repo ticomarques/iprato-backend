@@ -15,7 +15,7 @@ public class UserController {
 
     private final UserService userService;
 
-
+    @CrossOrigin(origins = "http://localhost:5174")
     @PostMapping("/register")
     @ResponseStatus(HttpStatus.CREATED)
     public UserResponse register(@RequestBody UserRequest request){
